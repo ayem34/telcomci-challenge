@@ -1,0 +1,11 @@
+# Versions EXACTES avec lesquelles les 8 soumissions ont été produites.
+# À utiliser pour reproduire les fichiers soumis à l'identique :
+#     pip install -r requirements-lock.txt
+# (requirements.txt donne seulement des versions minimales, pour développer.)
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+matplotlib==3.11.2
+shap==0.54.1
