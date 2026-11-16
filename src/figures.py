@@ -19,7 +19,7 @@ NOMS = {
     "02_analyse_rh": ["effectif_dans_le_temps", "effectif_departements_grades", "masse_salariale",
                       "masse_salariale_par_departement", "ecart_salaire_grade", "absenteisme_dans_le_temps",
                       "absenteisme_par_departement", "performance_engagement", "turnover_departements_postes",
-                      "facteurs_engagement_salaire", "cumul_engagement_salaire", "cdd", "contagion"],
+                     "facteurs_engagement_salaire", "cumul_engagement_salaire", "cdd", "contagion", "hypotheses_rh"],
     "03_modelisation": ["comparaison_modeles", "seuil_f1", "importance_themes", "shap"],
 }
 
