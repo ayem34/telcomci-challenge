@@ -7,13 +7,14 @@ sont faits plus tard dans le Pipeline scikit-learn (voir train.py).
 import numpy as np
 import pandas as pd
 
-# Catégories gardées : celles dont le taux de départ varie vraiment.
-# genre, ville, site, grade, niveau d'étude, source SIRH : peu d'écart de taux,
-# et les retirer améliore légèrement la validation (moins de bruit).
+# Catégories gardées : poste et département (fort écart de taux de départ), contrat (raison métier :
+# les CDD partent plus entre 9 mois et 2 ans). Ville, site, grade, niveau d'étude, source SIRH :
+# testés sans gain en validation. Genre : exclu (risque de discrimination).
 CAT_COLS = ["departement", "poste", "contrat"]
 
 
 def _years(later: pd.Series, earlier: pd.Series) -> pd.Series:
+    """Calcul la duree en annee."""
     return (later - earlier).dt.days / 365.25
 
 

@@ -46,9 +46,14 @@ def make_model(name: str, num_cols, cat_cols, C: float = 0.005):
     """Préparation + modèle dans UN Pipeline : tout ce qui apprend (médianes,
     catégories, échelle) n'apprend que sur les données passées à fit()."""
     if name == "ensemble":
-        # Réutilise les deux Pipelines ci-dessous : aucune duplication de code
+        # Réutilise les deux Pipelines ci-dessous 
         return RankBlend([make_model("logreg", num_cols, cat_cols, C),
                           make_model("lgbm", num_cols, cat_cols)], weights=[0.7, 0.3])
+    if name == "logreg_multiC":
+        # Moyenne des rangs de trois régressions voisines (C = 0,003 / 0,005 / 0,01) :
+        # même modèle que la v08, mais moins dépendant du choix exact de C
+        return RankBlend([make_model("logreg", num_cols, cat_cols, c) for c in (0.003, 0.005, 0.01)],
+                         weights=[1 / 3, 1 / 3, 1 / 3])
     if name == "logreg":
         num = Pipeline([("imp", SimpleImputer(strategy="median", add_indicator=True)),
                         ("sc", StandardScaler())])
