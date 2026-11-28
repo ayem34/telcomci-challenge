@@ -113,7 +113,7 @@ def exporter(dossier: str = "data/processed") -> None:
     jamais, il nettoie toujours les fichiers bruts lui-même (src/train.py, load()).
     """
     from pathlib import Path
-    from src.train import load            # import ici : évite un import circulaire
+    from src.train import load            
     train, test = load()
     Path(dossier).mkdir(parents=True, exist_ok=True)
     for nom, df in [("train", train), ("test", test)]:

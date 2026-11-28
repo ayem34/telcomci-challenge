@@ -21,6 +21,7 @@ NOMS = {
                       "absenteisme_par_departement", "performance_engagement", "turnover_departements_postes",
                      "facteurs_engagement_salaire", "cumul_engagement_salaire", "cdd", "contagion", "hypotheses_rh"],
     "03_modelisation": ["comparaison_modeles", "seuil_f1", "importance_themes", "shap"],
+    "05_investigation_v08": ["coefficients_v08", "stabilite_coefficients", "f1_selon_taux", "budget_alertes"],
 }
 
 

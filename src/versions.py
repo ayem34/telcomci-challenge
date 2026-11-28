@@ -41,6 +41,11 @@ VERSIONS = {
     # F1 local équivalent (0,324) ; seules 14 à 18 prédictions du test changent.
     "v09": dict(model="logreg", C=0.01, drop=[], taux=0.17094),                        # v08 avec C = 0,01
     "v10": dict(model="logreg", C=0.005, drop=[], taux=0.18),                          # v08 avec 18 % de 1                    
+    "v12": dict(model="logreg", C=0.003, drop=[], taux=0.17094),                       # exploratoire : v08 avec C = 0,003
+    "v13": dict(model="logreg", C=0.005, drop=[], taux=0.15),                          # exploratoire : v08 avec 15 % de 1
+    "v14": dict(model="logreg", C=0.005, drop=[], taux=0.19),                          # exploratoire : v08 avec 19 % de 1
+    "v15": dict(model="logreg_multiC", C=0.005, drop=[], taux=0.17094),                # v08 moyennée sur C = 0,003 / 0,005 / 0,01
+    "v16": dict(model="logreg_multiC", C=0.005, drop=[], taux=0.165),                  # v15 avec 16,5 % de 1 (moins d'alertes)
 }
 
 
