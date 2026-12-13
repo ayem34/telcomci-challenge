@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "bf3b29c4c14aa803e3b6",
+  "position": {
+    "x": 442,
+    "y": 335,
+    "z": 33942,
+    "height": 185,
+    "width": 396,
+    "tabOrder": 33942
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "anciennete_annees"
+                }
+              },
+              "queryRef": "RH_Test.anciennete_annees",
+              "nativeQueryRef": "anciennete_annees",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "Observations alertées"
+                }
+              },
+              "queryRef": "RH_Test.Observations alertées",
+              "nativeQueryRef": "Observations alertées"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

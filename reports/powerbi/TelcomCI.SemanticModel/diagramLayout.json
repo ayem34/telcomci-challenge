@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 334,
+            "y": 61
+          },
+          "nodeIndex": "Predictions_Test",
+          "nodeLineageTag": "a8a6eb54-064d-4d99-91f3-7a2427a70f83",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": -25
+          },
+          "nodeIndex": "RH_Test",
+          "nodeLineageTag": "c4e1ca7b-f5a4-4756-a65d-0e29b6a80221",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 568,
+            "y": 25
+          },
+          "nodeIndex": "RH_Train",
+          "nodeLineageTag": "f31bb91d-8c4f-48e2-9d46-0c47c0e94031",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 802,
+            "y": 99
+          },
+          "nodeIndex": "Qualite_Colonnes",
+          "nodeLineageTag": "767fae81-eec1-4444-8b12-474e19d2f020",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1086,
+            "y": 75
+          },
+          "nodeIndex": "Validation_Modele",
+          "nodeLineageTag": "ad7fae81-eec1-4444-8b12-474e19d2f030",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Toutes les tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Toutes les tables",
+  "defaultDiagram": "Toutes les tables"
+}

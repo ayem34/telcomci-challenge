@@ -1,0 +1,15 @@
+Observations historiques = COUNTROWS ( RH_Train )
+Départs observés = SUM ( RH_Train[target] )
+Taux départ 6 mois = DIVIDE ( [Départs observés], [Observations historiques] )
+Effectif observé dernière date =
+CALCULATE (
+    COUNTROWS ( RH_Train ),
+    RH_Train[date_reference]
+        = MAXX ( ALLSELECTED ( RH_Train[date_reference] ), RH_Train[date_reference] )
+)
+Observations test = COUNTROWS ( RH_Test )
+Observations alertées = CALCULATE ( COUNTROWS ( RH_Test ), Predictions_Test[prediction] = 1 )
+Non-alertes prédites = CALCULATE ( COUNTROWS ( RH_Test ), Predictions_Test[prediction] = 0 )
+Part alertée = DIVIDE ( [Observations alertées], [Observations test] )
+Observations avec salaire manquant = COUNTROWS ( FILTER ( RH_Train, ISBLANK ( RH_Train[salaire_mensuel] ) ) )
+Lignes avec anomalie = SUM ( RH_Train[anom_salaire_texte] ) + SUM ( RH_Train[anom_date] ) + SUM ( RH_Train[anom_codes] ) + SUM ( RH_Train[anom_libelles] )

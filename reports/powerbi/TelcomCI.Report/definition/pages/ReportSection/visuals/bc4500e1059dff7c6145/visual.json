@@ -1,0 +1,161 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "bc4500e1059dff7c6145",
+  "position": {
+    "x": 1019.0833697075512,
+    "y": 832.52348509289652,
+    "z": 14000,
+    "height": 181.70458956396368,
+    "width": 899.43771834162021,
+    "tabOrder": 14000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "date_reference"
+                }
+              },
+              "queryRef": "RH_Train.date_reference",
+              "nativeQueryRef": "date_reference"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Observations historiques"
+                }
+              },
+              "queryRef": "RH_Train.Observations historiques",
+              "nativeQueryRef": "Observations historiques"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Départs observés"
+                }
+              },
+              "queryRef": "RH_Train.Départs observés",
+              "nativeQueryRef": "Départs observés"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Taux départ 6 mois"
+                }
+              },
+              "queryRef": "RH_Train.Taux départ 6 mois",
+              "nativeQueryRef": "Taux départ 6 mois"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "8e638fd97c7738e45eb4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RH_Train"
+              }
+            },
+            "Property": "date_reference"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "2358b6a6b69d7b9382eb",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RH_Train"
+              }
+            },
+            "Property": "Observations historiques"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "65a207baf2f418a6e364",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RH_Train"
+              }
+            },
+            "Property": "Départs observés"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7f8a51e8aeab083c2635",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RH_Train"
+              }
+            },
+            "Property": "Taux départ 6 mois"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

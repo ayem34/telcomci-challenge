@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a2dbee7b1422d6948ce2",
+  "position": {
+    "x": 650,
+    "y": 145,
+    "z": 15150,
+    "height": 250,
+    "width": 610,
+    "tabOrder": 15150
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "date_reference"
+                }
+              },
+              "queryRef": "RH_Train.date_reference",
+              "nativeQueryRef": "date_reference"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "source_sirh"
+                }
+              },
+              "queryRef": "RH_Train.source_sirh",
+              "nativeQueryRef": "source_sirh"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "anom_salaire_texte"
+                }
+              },
+              "queryRef": "RH_Train.anom_salaire_texte",
+              "nativeQueryRef": "anom_salaire_texte"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "anom_date"
+                }
+              },
+              "queryRef": "RH_Train.anom_date",
+              "nativeQueryRef": "anom_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "anom_codes"
+                }
+              },
+              "queryRef": "RH_Train.anom_codes",
+              "nativeQueryRef": "anom_codes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "anom_libelles"
+                }
+              },
+              "queryRef": "RH_Train.anom_libelles",
+              "nativeQueryRef": "anom_libelles"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

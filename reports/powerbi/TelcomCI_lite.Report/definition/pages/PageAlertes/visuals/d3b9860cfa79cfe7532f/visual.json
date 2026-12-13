@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d3b9860cfa79cfe7532f",
+  "position": {
+    "x": 864,
+    "y": 335,
+    "z": 34364,
+    "height": 185,
+    "width": 396,
+    "tabOrder": 34364
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "jours_abs_3m"
+                }
+              },
+              "queryRef": "RH_Test.jours_abs_3m",
+              "nativeQueryRef": "jours_abs_3m",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "Observations alertées"
+                }
+              },
+              "queryRef": "RH_Test.Observations alertées",
+              "nativeQueryRef": "Observations alertées"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

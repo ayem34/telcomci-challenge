@@ -1,0 +1,468 @@
+table RH_Train
+	lineageTag: f31bb91d-8c4f-48e2-9d46-0c47c0e94031
+
+	measure 'Observations historiques' = COUNTROWS ( RH_Train )
+		lineageTag: ec0c0d5a-2bf3-47c1-b217-54a53f67e4f6
+
+	measure 'Départs observés' = SUM ( RH_Train[target] )
+		lineageTag: 78dd0c03-499a-4569-ae69-2445456c1e1d
+
+	measure 'Taux départ 6 mois' = DIVIDE ( [Départs observés], [Observations historiques] )
+		formatString: 0.0%
+		lineageTag: e59c78d9-e65a-447a-8ae8-cdc51996fcbd
+
+	measure 'Effectif observé dernière date' = CALCULATE ( COUNTROWS ( RH_Train ), RH_Train[date_reference] = MAXX ( ALLSELECTED ( RH_Train[date_reference] ), RH_Train[date_reference] ) )
+		formatString: #,0
+		lineageTag: a9d2e572-dfbe-4cfc-91a4-a4c047d3cafa
+
+	measure 'Taux de valeurs manquantes' = DIVIDE ( SUM ( Qualite_Colonnes[ValeursManquantes] ), SUM ( Qualite_Colonnes[ValeursAttendues] ) )
+		formatString: 0.0%
+		lineageTag: 997fae81-eec1-4444-8b12-474e19d2f021
+
+	measure 'Observations avec identifiants dupliqués' = COUNTROWS ( RH_Train ) - DISTINCTCOUNT ( RH_Train[id] )
+		formatString: #,0
+		lineageTag: 997fae81-eec1-4444-8b12-474e19d2f022
+
+	measure 'Ancienneté moyenne (années)' = AVERAGE ( RH_Train[anciennete_annees] )
+		formatString: 0.0
+		lineageTag: 2d995637-2388-45e6-95c8-5a99582d1001
+
+	column id
+		dataType: string
+		lineageTag: 7bb1246c-b535-4869-9911-2d60e8041d07
+		summarizeBy: none
+		sourceColumn: id
+
+	column date_reference
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 76f07798-c705-4715-bd16-7bb619ff3b14
+		summarizeBy: none
+		sourceColumn: date_reference
+
+		variation Variation
+			isDefault
+			relationship: 2c7cf222-9bdc-495e-aa3b-34cdb01553fb
+			defaultHierarchy: LocalDateTable_f26ed6a7-450b-41ad-b097-bee3d7fb2740.'Hiérarchie de dates'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column genre
+		dataType: string
+		lineageTag: 0b4282b1-0109-45fc-a9dc-7fa8f7829188
+		summarizeBy: none
+		sourceColumn: genre
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_naissance
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 90be67a5-4e79-43b8-997c-bd68a73420cc
+		summarizeBy: none
+		sourceColumn: date_naissance
+
+		variation Variation
+			isDefault
+			relationship: 5cd18b37-5737-458a-9d43-a76ab185fd54
+			defaultHierarchy: LocalDateTable_2649ed9a-471e-4246-a22f-3075e4dc6379.'Hiérarchie de dates'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column ville_affectation
+		dataType: string
+		lineageTag: a61d58cb-8237-4387-8af0-55d2ba0bcb52
+		summarizeBy: none
+		sourceColumn: ville_affectation
+
+		annotation SummarizationSetBy = Automatic
+
+	column departement
+		dataType: string
+		lineageTag: 3cd836ce-3750-40cd-99a3-822fdbc9403c
+		summarizeBy: none
+		sourceColumn: departement
+
+		annotation SummarizationSetBy = Automatic
+
+	column poste
+		dataType: string
+		lineageTag: eca590b8-6975-4a5e-acc4-54ed347cdc01
+		summarizeBy: none
+		sourceColumn: poste
+
+		annotation SummarizationSetBy = Automatic
+
+	column niveau_etude
+		dataType: string
+		lineageTag: 6e237d6d-3189-4e12-9490-1bfca538544e
+		summarizeBy: none
+		sourceColumn: niveau_etude
+
+		annotation SummarizationSetBy = Automatic
+
+	column contrat
+		dataType: string
+		lineageTag: 445fd2fb-aa88-448d-b304-13b6a812c1ee
+		summarizeBy: none
+		sourceColumn: contrat
+
+		annotation SummarizationSetBy = Automatic
+
+	column grade
+		dataType: string
+		lineageTag: cd89a658-1de9-446d-bc45-5a09d5e49711
+		summarizeBy: none
+		sourceColumn: grade
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_embauche
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: a0769100-d377-4fc4-b94c-d9334b7071b4
+		summarizeBy: none
+		sourceColumn: date_embauche
+
+		variation Variation
+			isDefault
+			relationship: f7d47462-5cd9-4d76-90bb-1b27d054a18d
+			defaultHierarchy: LocalDateTable_5953d959-2795-451e-b95c-0ea8327b6d0b.'Hiérarchie de dates'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_derniere_promotion
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 870f36ba-5f23-46d6-b7b3-d1af451d70e6
+		summarizeBy: none
+		sourceColumn: date_derniere_promotion
+
+		variation Variation
+			isDefault
+			relationship: f52e818d-7771-4338-89fd-c70212ebb3c1
+			defaultHierarchy: LocalDateTable_6c7951e5-8c72-442a-8ef5-eb4ced29e111.'Hiérarchie de dates'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column salaire_mensuel
+		dataType: double
+		formatString: #,0
+		lineageTag: 36d577eb-e521-481d-82c3-44d09b38b4a9
+		summarizeBy: sum
+		sourceColumn: salaire_mensuel
+
+		annotation SummarizationSetBy = Automatic
+
+	column salaire_12m_avant
+		dataType: double
+		formatString: #,0
+		lineageTag: 300a3de8-72ac-4f43-b2c1-439b27482a8f
+		summarizeBy: sum
+		sourceColumn: salaire_12m_avant
+
+		annotation SummarizationSetBy = Automatic
+
+	column reference_salaire_grade
+		dataType: double
+		formatString: #,0
+		lineageTag: 99a71d0e-eed1-488b-af95-bfb144fb1ba9
+		summarizeBy: sum
+		sourceColumn: reference_salaire_grade
+
+		annotation SummarizationSetBy = Automatic
+
+	column performance_actuelle
+		dataType: double
+		lineageTag: cca2a464-ed3b-4a77-983b-14af4600dc01
+		summarizeBy: sum
+		sourceColumn: performance_actuelle
+
+		annotation SummarizationSetBy = Automatic
+
+	column performance_precedente
+		dataType: double
+		lineageTag: b68d6321-2bc5-4d23-ac90-0f681e36fda7
+		summarizeBy: sum
+		sourceColumn: performance_precedente
+
+		annotation SummarizationSetBy = Automatic
+
+	column engagement_actuel
+		dataType: double
+		lineageTag: 7149bf57-5df4-40b2-85d3-6631584735ce
+		summarizeBy: sum
+		sourceColumn: engagement_actuel
+
+		annotation SummarizationSetBy = Automatic
+
+	column engagement_precedent
+		dataType: double
+		lineageTag: 4fbeb0b8-5c90-4b34-81cc-5224994aef00
+		summarizeBy: sum
+		sourceColumn: engagement_precedent
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_derniere_absence
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: aaa69231-1c3b-4cf6-940f-bb50f22f3480
+		summarizeBy: none
+		sourceColumn: date_derniere_absence
+
+		variation Variation
+			isDefault
+			relationship: 5dab677e-b914-4ee6-9fe2-aa7772508ed8
+			defaultHierarchy: LocalDateTable_ced61007-b363-44f4-8c15-929f48a08145.'Hiérarchie de dates'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column jours_abs_m1
+		dataType: double
+		lineageTag: 72188ba1-1a73-436b-9328-c019aeb4c355
+		summarizeBy: sum
+		sourceColumn: jours_abs_m1
+
+		annotation SummarizationSetBy = Automatic
+
+	column jours_abs_m2
+		dataType: double
+		lineageTag: fa8dad81-7656-47de-a21f-a3ca42a11991
+		summarizeBy: sum
+		sourceColumn: jours_abs_m2
+
+		annotation SummarizationSetBy = Automatic
+
+	column jours_abs_m3
+		dataType: double
+		lineageTag: 78cefa00-5d4a-4bd6-8cd1-0777e007ea10
+		summarizeBy: sum
+		sourceColumn: jours_abs_m3
+
+		annotation SummarizationSetBy = Automatic
+
+	column jours_abs_m4
+		dataType: double
+		lineageTag: ed7270c9-5f65-41af-9832-2a0febfe1022
+		summarizeBy: sum
+		sourceColumn: jours_abs_m4
+
+		annotation SummarizationSetBy = Automatic
+
+	column jours_abs_m5
+		dataType: double
+		lineageTag: a85dcfad-7704-473d-9c49-7dacc56e5028
+		summarizeBy: sum
+		sourceColumn: jours_abs_m5
+
+		annotation SummarizationSetBy = Automatic
+
+	column jours_abs_m6
+		dataType: double
+		lineageTag: 7082cb7a-0255-4e28-9017-8080fbbdd74b
+		summarizeBy: sum
+		sourceColumn: jours_abs_m6
+
+		annotation SummarizationSetBy = Automatic
+
+	column abs_non_just_m1
+		dataType: double
+		lineageTag: 45865e90-2b0e-4ab5-890e-8b3baf7674c7
+		summarizeBy: sum
+		sourceColumn: abs_non_just_m1
+
+		annotation SummarizationSetBy = Automatic
+
+	column abs_non_just_m2
+		dataType: double
+		lineageTag: 26028475-3290-448f-922c-eaaa5e5d5d78
+		summarizeBy: sum
+		sourceColumn: abs_non_just_m2
+
+		annotation SummarizationSetBy = Automatic
+
+	column abs_non_just_m3
+		dataType: double
+		lineageTag: 2ba77482-904a-4ee4-a318-21c623e6edc1
+		summarizeBy: sum
+		sourceColumn: abs_non_just_m3
+
+		annotation SummarizationSetBy = Automatic
+
+	column abs_non_just_m4
+		dataType: double
+		lineageTag: a3f4a8b2-92e8-453f-ab07-0772e84deba4
+		summarizeBy: sum
+		sourceColumn: abs_non_just_m4
+
+		annotation SummarizationSetBy = Automatic
+
+	column abs_non_just_m5
+		dataType: double
+		lineageTag: 70187d9e-41c2-45f8-bd59-352c94c3b746
+		summarizeBy: sum
+		sourceColumn: abs_non_just_m5
+
+		annotation SummarizationSetBy = Automatic
+
+	column abs_non_just_m6
+		dataType: double
+		lineageTag: 4c9e7430-3f01-4a18-b5c1-fbe09365b17b
+		summarizeBy: sum
+		sourceColumn: abs_non_just_m6
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_abs_m1
+		dataType: double
+		lineageTag: ab79c43b-d99b-4d5d-8007-b90dc67b1cc0
+		summarizeBy: sum
+		sourceColumn: nb_abs_m1
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_abs_m2
+		dataType: double
+		lineageTag: 8b97dedc-07a5-4111-bd5b-f9a05740e2ef
+		summarizeBy: sum
+		sourceColumn: nb_abs_m2
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_abs_m3
+		dataType: double
+		lineageTag: a09c978d-eb3b-44a1-b8d7-01d89708c634
+		summarizeBy: sum
+		sourceColumn: nb_abs_m3
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_abs_m4
+		dataType: double
+		lineageTag: fd0bb07c-d2e2-469d-b6c2-a5b9066baed1
+		summarizeBy: sum
+		sourceColumn: nb_abs_m4
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_abs_m5
+		dataType: double
+		lineageTag: 042de080-ddc6-4e2e-9f9f-1cecc5db2729
+		summarizeBy: sum
+		sourceColumn: nb_abs_m5
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_abs_m6
+		dataType: double
+		lineageTag: 7937046d-4ca8-4f5b-9f8d-43a17b9fda72
+		summarizeBy: sum
+		sourceColumn: nb_abs_m6
+
+		annotation SummarizationSetBy = Automatic
+
+	column taille_departement
+		dataType: double
+		lineageTag: 24003035-fa27-47d0-808c-437d7dfbebd7
+		summarizeBy: sum
+		sourceColumn: taille_departement
+
+		annotation SummarizationSetBy = Automatic
+
+	column code_site
+		dataType: string
+		lineageTag: 2ec5c8ae-c972-47e5-af28-0527b0623324
+		summarizeBy: none
+		sourceColumn: code_site
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_sirh
+		dataType: string
+		lineageTag: 4d774a96-c035-4b92-ab5a-c0d5c3db54e0
+		summarizeBy: none
+		sourceColumn: source_sirh
+
+		annotation SummarizationSetBy = Automatic
+
+	column target
+		dataType: int64
+		lineageTag: 5e8d3832-f429-4bdd-a824-dffa4bf1d9e5
+		summarizeBy: sum
+		sourceColumn: target
+
+		annotation SummarizationSetBy = Automatic
+
+	column anom_salaire_texte
+		dataType: int64
+		lineageTag: 8c901d19-d743-4d48-870e-6c060ff79c8a
+		summarizeBy: sum
+		sourceColumn: anom_salaire_texte
+
+		annotation SummarizationSetBy = Automatic
+
+	column anom_date
+		dataType: int64
+		lineageTag: 73fddefa-9248-4a30-8533-8b920d33cf44
+		summarizeBy: sum
+		sourceColumn: anom_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column anom_codes
+		dataType: int64
+		lineageTag: ad3693b6-c590-4bdf-a5c8-03d8ef20fb9b
+		summarizeBy: sum
+		sourceColumn: anom_codes
+
+		annotation SummarizationSetBy = Automatic
+
+	column anom_libelles
+		dataType: int64
+		lineageTag: adeb36d6-084c-44c5-9388-c24ebb1fcf5f
+		summarizeBy: sum
+		sourceColumn: anom_libelles
+
+		annotation SummarizationSetBy = Automatic
+
+	column anciennete_annees
+		dataType: double
+		lineageTag: 4a858077434284d36fcec29dda7a0472
+		summarizeBy: sum
+		sourceColumn: anciennete_annees
+
+		annotation SummarizationSetBy = Automatic
+
+	column jours_abs_3m
+		dataType: double
+		lineageTag: c6a83a52686bb12adf5b195bec479254
+		summarizeBy: sum
+		sourceColumn: jours_abs_3m
+
+		annotation SummarizationSetBy = Automatic
+
+	partition RH_Train = m
+		mode: import
+		source =
+				let
+								    Source = Csv.Document(File.Contents(RacineProjet & "\data/processed/telcopeople_train_clean.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+								    EnTetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+								    Types = Table.TransformColumnTypes(EnTetes, {{"id", type text}, {"date_reference", type date}, {"genre", type text}, {"date_naissance", type date}, {"ville_affectation", type text}, {"departement", type text}, {"poste", type text}, {"niveau_etude", type text}, {"contrat", type text}, {"grade", type text}, {"date_embauche", type date}, {"date_derniere_promotion", type date}, {"salaire_mensuel", type number}, {"salaire_12m_avant", type number}, {"reference_salaire_grade", type number}, {"performance_actuelle", type number}, {"performance_precedente", type number}, {"engagement_actuel", type number}, {"engagement_precedent", type number}, {"date_derniere_absence", type date}, {"jours_abs_m1", type number}, {"jours_abs_m2", type number}, {"jours_abs_m3", type number}, {"jours_abs_m4", type number}, {"jours_abs_m5", type number}, {"jours_abs_m6", type number}, {"abs_non_just_m1", type number}, {"abs_non_just_m2", type number}, {"abs_non_just_m3", type number}, {"abs_non_just_m4", type number}, {"abs_non_just_m5", type number}, {"abs_non_just_m6", type number}, {"nb_abs_m1", type number}, {"nb_abs_m2", type number}, {"nb_abs_m3", type number}, {"nb_abs_m4", type number}, {"nb_abs_m5", type number}, {"nb_abs_m6", type number}, {"taille_departement", type number}, {"code_site", type text}, {"source_sirh", type text}, {"target", Int64.Type}, {"anom_salaire_texte", Int64.Type}, {"anom_date", Int64.Type}, {"anom_codes", Int64.Type}, {"anom_libelles", Int64.Type}}, "en-US"),
+				                    Anciennete = Table.AddColumn(Types, "anciennete_annees", each if [date_embauche] = null or [date_reference] = null then null else Duration.TotalDays([date_reference]-[date_embauche])/365.25, type number),
+				                    Abs3M = Table.AddColumn(Anciennete, "jours_abs_3m", each List.Sum(List.RemoveNulls({[jours_abs_m1],[jours_abs_m2],[jours_abs_m3]})), type number)
+				                in
+				                    Abs3M
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "659ce62de74582274acd",
+  "position": {
+    "x": 20,
+    "y": 145,
+    "z": 14520,
+    "height": 250,
+    "width": 610,
+    "tabOrder": 14520
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualite_Colonnes"
+                    }
+                  },
+                  "Property": "Champ"
+                }
+              },
+              "queryRef": "Qualite_Colonnes.Champ",
+              "nativeQueryRef": "Champ",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": []
+        }
+      }
+    }
+  }
+}

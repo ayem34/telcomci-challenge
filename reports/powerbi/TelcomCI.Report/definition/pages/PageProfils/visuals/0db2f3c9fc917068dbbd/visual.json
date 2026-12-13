@@ -1,0 +1,103 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "0db2f3c9fc917068dbbd",
+  "position": {
+    "x": 442,
+    "y": 466,
+    "z": 47042,
+    "height": 230,
+    "width": 818,
+    "tabOrder": 47042
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "contrat"
+                }
+              },
+              "queryRef": "RH_Train.contrat",
+              "nativeQueryRef": "contrat",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "departement"
+                }
+              },
+              "queryRef": "RH_Train.departement",
+              "nativeQueryRef": "departement",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Observations historiques"
+                }
+              },
+              "queryRef": "RH_Train.Observations historiques",
+              "nativeQueryRef": "Observations historiques"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Départs observés"
+                }
+              },
+              "queryRef": "RH_Train.Départs observés",
+              "nativeQueryRef": "Départs observés"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Taux départ 6 mois"
+                }
+              },
+              "queryRef": "RH_Train.Taux départ 6 mois",
+              "nativeQueryRef": "Taux départ 6 mois"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

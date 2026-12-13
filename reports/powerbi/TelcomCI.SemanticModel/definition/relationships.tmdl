@@ -1,0 +1,59 @@
+relationship 2367ce7d-b10c-46e3-9b4d-799ec5805d39
+	fromColumn: RH_Test.id
+	toColumn: Predictions_Test.id
+
+relationship 56c03506-5afd-47b1-8e01-cb39fe6c0615
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Test.date_reference
+	toColumn: LocalDateTable_eed5fa8d-4519-4605-940d-5b28c4878a5f.Date
+
+relationship 2e73b8c8-bcc3-4b16-93d4-ed479a73cb46
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Test.date_naissance
+	toColumn: LocalDateTable_0e5cf356-78f5-4eae-9877-44efa0d80ed7.Date
+
+relationship 2554494e-83d8-4ef3-b4d4-1ad16d1a9e25
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Test.date_embauche
+	toColumn: LocalDateTable_326dd180-f060-4dbe-adf8-51e63413d726.Date
+
+relationship 606baa13-6a98-43f4-a71e-d87266d9de0d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Test.date_derniere_promotion
+	toColumn: LocalDateTable_7b10b790-377e-4920-a6ba-7f8fa3831723.Date
+
+relationship e2d9ef8d-8a04-473c-a75c-b821d981a2d2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Test.date_derniere_absence
+	toColumn: LocalDateTable_e5eadfc1-0b24-4322-a20b-354adbf917e2.Date
+
+relationship 2c7cf222-9bdc-495e-aa3b-34cdb01553fb
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Train.date_reference
+	toColumn: LocalDateTable_f26ed6a7-450b-41ad-b097-bee3d7fb2740.Date
+
+relationship 5cd18b37-5737-458a-9d43-a76ab185fd54
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Train.date_naissance
+	toColumn: LocalDateTable_2649ed9a-471e-4246-a22f-3075e4dc6379.Date
+
+relationship f7d47462-5cd9-4d76-90bb-1b27d054a18d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Train.date_embauche
+	toColumn: LocalDateTable_5953d959-2795-451e-b95c-0ea8327b6d0b.Date
+
+relationship f52e818d-7771-4338-89fd-c70212ebb3c1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Train.date_derniere_promotion
+	toColumn: LocalDateTable_6c7951e5-8c72-442a-8ef5-eb4ced29e111.Date
+
+relationship 5dab677e-b914-4ee6-9fe2-aa7772508ed8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RH_Train.date_derniere_absence
+	toColumn: LocalDateTable_ced61007-b363-44f4-8c15-929f48a08145.Date
+
+relationship d8598bdf-8e3f-4ff4-977f-19abade23766
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Validation_Modele.Date_validation
+	toColumn: LocalDateTable_b9c8e2a0-f896-47d8-8279-c38b05e22e2f.Date
+

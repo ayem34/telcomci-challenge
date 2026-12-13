@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "9516bb7542a4291b7621",
+  "position": {
+    "x": 20,
+    "y": 400,
+    "width": 1240,
+    "height": 100,
+    "z": 40020,
+    "tabOrder": 40020
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "v08 : F1 local 0,322 ; plis temporels 0,302 / 0,347 / 0,316 ; score public 0,366. Les protocoles diffèrent. Le CSV de test ne permet pas de calculer précision, rappel ou F1.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "16px",
+                      "color": "#16324F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "3779b6ed5daa1a12887b",
+  "position": {
+    "x": 329.71773057637051,
+    "y": 50.62595075778917,
+    "z": 6330,
+    "height": 106.44430672150544,
+    "width": 290.77469153191731,
+    "tabOrder": 6330
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "Observations alertées"
+                }
+              },
+              "queryRef": "RH_Test.Observations alertées",
+              "nativeQueryRef": "Observations alertées"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "queryRef": "RH_Train.Observations avec identifiants dupliqués",
+              "nativeQueryRef": "Observations avec identifiants dupliqués",
+              "field": {
+                "Measure": {
+                  "Property": "Observations avec identifiants dupliqués",
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "position": {
+    "width": 290,
+    "tabOrder": 6400,
+    "z": 6400,
+    "x": 640,
+    "height": 70,
+    "y": 60
+  },
+  "name": "d0b1ca00000000000001",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json"
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c1197158ce4913222665",
+  "position": {
+    "x": 650,
+    "y": 100,
+    "z": 10650,
+    "height": 270,
+    "width": 610,
+    "tabOrder": 10650
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Validation_Modele"
+                    }
+                  },
+                  "Property": "Version"
+                }
+              },
+              "queryRef": "Validation_Modele.Version",
+              "nativeQueryRef": "Version"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Validation_Modele"
+                    }
+                  },
+                  "Property": "Evaluation"
+                }
+              },
+              "queryRef": "Validation_Modele.Evaluation",
+              "nativeQueryRef": "Evaluation"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Validation_Modele"
+                    }
+                  },
+                  "Property": "Date_validation"
+                }
+              },
+              "queryRef": "Validation_Modele.Date_validation",
+              "nativeQueryRef": "Date_validation"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Validation_Modele"
+                    }
+                  },
+                  "Property": "F1"
+                }
+              },
+              "queryRef": "Validation_Modele.F1",
+              "nativeQueryRef": "F1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Validation_Modele"
+                    }
+                  },
+                  "Property": "Methode"
+                }
+              },
+              "queryRef": "Validation_Modele.Methode",
+              "nativeQueryRef": "Methode"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

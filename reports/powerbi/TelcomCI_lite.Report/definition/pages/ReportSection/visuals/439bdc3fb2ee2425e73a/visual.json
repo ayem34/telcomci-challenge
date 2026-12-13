@@ -1,0 +1,162 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "439bdc3fb2ee2425e73a",
+  "position": {
+    "x": 311.54431235562566,
+    "y": 603.61710518902464,
+    "z": 13000,
+    "height": 443.95064510676656,
+    "width": 689.29179108682172,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "departement"
+                }
+              },
+              "queryRef": "RH_Train.departement",
+              "nativeQueryRef": "departement",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Observations historiques"
+                }
+              },
+              "queryRef": "RH_Train.Observations historiques",
+              "nativeQueryRef": "Observations historiques"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Taux départ 6 mois"
+                }
+              },
+              "queryRef": "RH_Train.Taux départ 6 mois",
+              "nativeQueryRef": "Taux départ 6 mois"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "titleFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "titleFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a5f100af509c57d76774",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RH_Train"
+              }
+            },
+            "Property": "departement"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e14e0a280e7141c3f605",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RH_Train"
+              }
+            },
+            "Property": "Taux départ 6 mois"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "419d206a6ec4b1213e75",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RH_Train"
+              }
+            },
+            "Property": "Observations historiques"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

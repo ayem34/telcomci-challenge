@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b4939611893bd13466ad",
+  "position": {
+    "x": 650,
+    "y": 420,
+    "z": 42650,
+    "height": 276,
+    "width": 610,
+    "tabOrder": 42650
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualite_Colonnes"
+                    }
+                  },
+                  "Property": "Champ"
+                }
+              },
+              "queryRef": "Qualite_Colonnes.Champ",
+              "nativeQueryRef": "Champ"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualite_Colonnes"
+                    }
+                  },
+                  "Property": "ValeursManquantes"
+                }
+              },
+              "queryRef": "Qualite_Colonnes.ValeursManquantes",
+              "nativeQueryRef": "ValeursManquantes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualite_Colonnes"
+                    }
+                  },
+                  "Property": "ValeursAttendues"
+                }
+              },
+              "queryRef": "Qualite_Colonnes.ValeursAttendues",
+              "nativeQueryRef": "ValeursAttendues"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

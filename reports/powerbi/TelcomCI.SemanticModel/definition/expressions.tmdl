@@ -1,0 +1,5 @@
+expression RacineProjet = "D:\\IDSI\\SEMESTRE_3\\PROJET DATA\\telcomci-challenge" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 2c064b08-e9e8-4f5d-b96a-f0f08421807e
+
+	annotation PBI_ResultType = Text
+

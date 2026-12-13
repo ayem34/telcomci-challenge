@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "0b725ede93d94b85f2cb",
+  "position": {
+    "x": 20,
+    "y": 260,
+    "z": 26020,
+    "height": 190,
+    "width": 396,
+    "tabOrder": 26020
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "salaire_mensuel"
+                }
+              },
+              "queryRef": "RH_Train.salaire_mensuel",
+              "nativeQueryRef": "salaire_mensuel",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "target"
+                }
+              },
+              "queryRef": "RH_Train.target",
+              "nativeQueryRef": "target"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Observations historiques"
+                }
+              },
+              "queryRef": "RH_Train.Observations historiques",
+              "nativeQueryRef": "Observations historiques"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

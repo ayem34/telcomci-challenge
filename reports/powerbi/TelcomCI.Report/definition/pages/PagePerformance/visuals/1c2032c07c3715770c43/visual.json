@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "1c2032c07c3715770c43",
+  "position": {
+    "x": 20,
+    "y": 100,
+    "z": 10020,
+    "height": 270,
+    "width": 610,
+    "tabOrder": 10020
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Validation_Modele"
+                    }
+                  },
+                  "Property": "Date_validation"
+                }
+              },
+              "queryRef": "Validation_Modele.Date_validation",
+              "nativeQueryRef": "Date_validation",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Validation_Modele"
+                    }
+                  },
+                  "Property": "Evaluation"
+                }
+              },
+              "queryRef": "Validation_Modele.Evaluation",
+              "nativeQueryRef": "Evaluation"
+            }
+          ]
+        },
+        "Y": {
+          "projections": []
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Validation_Modele"
+                  }
+                },
+                "Property": "Date_validation"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  }
+}

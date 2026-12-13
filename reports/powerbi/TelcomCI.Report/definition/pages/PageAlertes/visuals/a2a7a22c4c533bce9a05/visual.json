@@ -1,0 +1,89 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a2a7a22c4c533bce9a05",
+  "position": {
+    "x": 20,
+    "y": 335,
+    "z": 33520,
+    "height": 185,
+    "width": 396,
+    "tabOrder": 33520
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "poste"
+                }
+              },
+              "queryRef": "RH_Test.poste",
+              "nativeQueryRef": "poste",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "departement"
+                }
+              },
+              "queryRef": "RH_Test.departement",
+              "nativeQueryRef": "departement",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "Observations alertées"
+                }
+              },
+              "queryRef": "RH_Test.Observations alertées",
+              "nativeQueryRef": "Observations alertées"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "Part alertée"
+                }
+              },
+              "queryRef": "RH_Test.Part alertée",
+              "nativeQueryRef": "Part alertée"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

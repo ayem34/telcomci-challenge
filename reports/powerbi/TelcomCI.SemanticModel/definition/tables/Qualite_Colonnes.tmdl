@@ -1,0 +1,28 @@
+table Qualite_Colonnes
+	lineageTag: 767fae81-eec1-4444-8b12-474e19d2f020
+
+	column Champ
+		dataType: string
+		lineageTag: cfd0b8012c023984773f121e55ac4331
+		sourceColumn: Champ
+
+	column ValeursManquantes
+		dataType: int64
+		lineageTag: f294f6be13ace37bfea21eef4debf58f
+		sourceColumn: ValeursManquantes
+
+	column ValeursAttendues
+		dataType: int64
+		lineageTag: dcbc9bf12f83c40fe449f4e02a677f18
+		sourceColumn: ValeursAttendues
+
+	partition Qualite_Colonnes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(RacineProjet & "\reports/powerbi/Qualite_Colonnes.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    EnTetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(EnTetes, {{"Champ", type text}, {"ValeursManquantes", Int64.Type}, {"ValeursAttendues", Int64.Type}}, "fr-FR")
+				in
+				    Types
+

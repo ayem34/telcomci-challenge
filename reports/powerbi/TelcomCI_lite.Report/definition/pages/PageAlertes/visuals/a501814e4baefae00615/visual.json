@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a501814e4baefae00615",
+  "position": {
+    "x": 20,
+    "y": 145,
+    "z": 14520,
+    "height": 175,
+    "width": 396,
+    "tabOrder": 14520
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "departement"
+                }
+              },
+              "queryRef": "RH_Test.departement",
+              "nativeQueryRef": "departement",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "Observations alertées"
+                }
+              },
+              "queryRef": "RH_Test.Observations alertées",
+              "nativeQueryRef": "Observations alertées"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

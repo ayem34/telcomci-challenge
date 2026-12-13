@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "404222c2980db141ebae",
+  "position": {
+    "x": 864,
+    "y": 260,
+    "z": 26864,
+    "height": 190,
+    "width": 396,
+    "tabOrder": 26864
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "performance_actuelle"
+                }
+              },
+              "queryRef": "RH_Train.performance_actuelle",
+              "nativeQueryRef": "performance_actuelle",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "target"
+                }
+              },
+              "queryRef": "RH_Train.target",
+              "nativeQueryRef": "target"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Observations historiques"
+                }
+              },
+              "queryRef": "RH_Train.Observations historiques",
+              "nativeQueryRef": "Observations historiques"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

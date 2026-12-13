@@ -1,0 +1,135 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c8dfa37dee80c5b80962",
+  "position": {
+    "x": 20,
+    "y": 535,
+    "z": 53520,
+    "height": 165,
+    "width": 1240,
+    "tabOrder": 53520
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "id"
+                }
+              },
+              "queryRef": "RH_Test.id",
+              "nativeQueryRef": "id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "departement"
+                }
+              },
+              "queryRef": "RH_Test.departement",
+              "nativeQueryRef": "departement"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "poste"
+                }
+              },
+              "queryRef": "RH_Test.poste",
+              "nativeQueryRef": "poste"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "contrat"
+                }
+              },
+              "queryRef": "RH_Test.contrat",
+              "nativeQueryRef": "contrat"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "salaire_mensuel"
+                }
+              },
+              "queryRef": "RH_Test.salaire_mensuel",
+              "nativeQueryRef": "salaire_mensuel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "engagement_actuel"
+                }
+              },
+              "queryRef": "RH_Test.engagement_actuel",
+              "nativeQueryRef": "engagement_actuel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Test"
+                    }
+                  },
+                  "Property": "jours_abs_3m"
+                }
+              },
+              "queryRef": "RH_Test.jours_abs_3m",
+              "nativeQueryRef": "jours_abs_3m"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Predictions_Test"
+                    }
+                  },
+                  "Property": "prediction"
+                }
+              },
+              "queryRef": "Predictions_Test.prediction",
+              "nativeQueryRef": "prediction"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

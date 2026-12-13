@@ -1,0 +1,32 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_ProTooling = ["DevMode"]
+
+annotation PBI_QueryOrder = ["Predictions_Test","RH_Test","RH_Train","Qualite_Colonnes","Validation_Modele","RacineProjet"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+ref table Predictions_Test
+ref table RH_Test
+ref table RH_Train
+ref table Qualite_Colonnes
+ref table Validation_Modele
+ref table DateTableTemplate_fc50d9b5-e263-4e2a-aca7-1e4f103fa2a1
+ref table LocalDateTable_eed5fa8d-4519-4605-940d-5b28c4878a5f
+ref table LocalDateTable_0e5cf356-78f5-4eae-9877-44efa0d80ed7
+ref table LocalDateTable_326dd180-f060-4dbe-adf8-51e63413d726
+ref table LocalDateTable_7b10b790-377e-4920-a6ba-7f8fa3831723
+ref table LocalDateTable_e5eadfc1-0b24-4322-a20b-354adbf917e2
+ref table LocalDateTable_f26ed6a7-450b-41ad-b097-bee3d7fb2740
+ref table LocalDateTable_2649ed9a-471e-4246-a22f-3075e4dc6379
+ref table LocalDateTable_5953d959-2795-451e-b95c-0ea8327b6d0b
+ref table LocalDateTable_6c7951e5-8c72-442a-8ef5-eb4ced29e111
+ref table LocalDateTable_ced61007-b363-44f4-8c15-929f48a08145
+ref table LocalDateTable_b9c8e2a0-f896-47d8-8279-c38b05e22e2f
+

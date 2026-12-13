@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "f572d8d2595fc6fd357c",
+  "position": {
+    "x": 424.42373749833945,
+    "y": 251.85584422978383,
+    "z": 11000,
+    "height": 514.8296704312304,
+    "width": 896.40930851555413,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "date_reference"
+                }
+              },
+              "queryRef": "RH_Train.date_reference",
+              "nativeQueryRef": "date_reference",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Taux départ 6 mois"
+                }
+              },
+              "queryRef": "RH_Train.Taux départ 6 mois",
+              "nativeQueryRef": "Taux départ 6 mois"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            },
+            "titleFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            },
+            "titleFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "487d7e94d6e6ba6bd708",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RH_Train"
+              }
+            },
+            "Property": "date_reference"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4f7c284132c14132e972",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RH_Train"
+              }
+            },
+            "Property": "Taux départ 6 mois"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

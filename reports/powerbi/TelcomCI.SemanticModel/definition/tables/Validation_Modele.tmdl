@@ -1,0 +1,64 @@
+table Validation_Modele
+	lineageTag: ad7fae81-eec1-4444-8b12-474e19d2f030
+
+	column Version
+		dataType: string
+		lineageTag: 0f80a37d7f851753b7208dcddad8132a
+		summarizeBy: none
+		sourceColumn: Version
+
+		annotation SummarizationSetBy = Automatic
+
+	column Evaluation
+		dataType: string
+		lineageTag: 0a81a4bf4bbf244c14e9f3d1ec70bbf9
+		summarizeBy: none
+		sourceColumn: Evaluation
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date_validation
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 94d554e7754ff962c74a8dbd767a5a8a
+		summarizeBy: none
+		sourceColumn: Date_validation
+
+		variation Variation
+			isDefault
+			relationship: d8598bdf-8e3f-4ff4-977f-19abade23766
+			defaultHierarchy: LocalDateTable_b9c8e2a0-f896-47d8-8279-c38b05e22e2f.'Hiérarchie de dates'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column F1
+		dataType: double
+		lineageTag: b336689632e80b849ed50c2b2b601527
+		summarizeBy: sum
+		sourceColumn: F1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Methode
+		dataType: string
+		lineageTag: 42a07769d421b2c10e8e65a1c9fa1fcd
+		summarizeBy: none
+		sourceColumn: Methode
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Validation_Modele = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(RacineProjet & "\reports/powerbi/Validation_Modele.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    EnTetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    DateVideEnNull = Table.ReplaceValue(EnTetes, "", null, Replacer.ReplaceValue, {"Date_validation"}),
+				    Types = Table.TransformColumnTypes(DateVideEnNull, {{"Version", type text}, {"Evaluation", type text}, {"Date_validation", type date}, {"F1", type number}, {"Methode", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table
+

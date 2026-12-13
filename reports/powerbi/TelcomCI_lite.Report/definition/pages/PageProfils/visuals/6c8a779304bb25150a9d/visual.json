@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "6c8a779304bb25150a9d",
+  "position": {
+    "x": 20,
+    "y": 466,
+    "z": 46620,
+    "height": 230,
+    "width": 396,
+    "tabOrder": 46620
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "poste"
+                }
+              },
+              "queryRef": "RH_Train.poste",
+              "nativeQueryRef": "poste",
+              "active": true
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Observations historiques"
+                }
+              },
+              "queryRef": "RH_Train.Observations historiques",
+              "nativeQueryRef": "Observations historiques"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Ancienneté moyenne (années)"
+                }
+              },
+              "queryRef": "RH_Train.Ancienneté moyenne (années)",
+              "nativeQueryRef": "Ancienneté moyenne (années)",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RH_Train"
+                    }
+                  },
+                  "Property": "Taux départ 6 mois"
+                }
+              },
+              "queryRef": "RH_Train.Taux départ 6 mois",
+              "nativeQueryRef": "Taux départ 6 mois"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

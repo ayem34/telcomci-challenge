@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/main/Report%20Metadata%20Schema/artifactMetadata/1.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel"
+  },
+  "config": {
+    "version": "1.0",
+    "logicalId": "6b51d12d-1d62-4eed-babc-32ba47fe4e21"
+  }
+}

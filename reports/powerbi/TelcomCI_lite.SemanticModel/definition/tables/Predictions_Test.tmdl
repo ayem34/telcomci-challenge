@@ -1,0 +1,24 @@
+table Predictions_Test
+	lineageTag: a8a6eb54-064d-4d99-91f3-7a2427a70f83
+
+	column id
+		dataType: string
+		lineageTag: cdd4588b-5ef9-46f1-8817-d38e132d0ffd
+		summarizeBy: none
+		sourceColumn: id
+
+	column prediction
+		dataType: int64
+		lineageTag: 7b224485-a34e-4f63-9ae3-246170351256
+		sourceColumn: prediction
+
+	partition Predictions_Test = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(RacineProjet & "\submissions/v08_logreg_s63.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    EnTetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(EnTetes, {{"id", type text}, {"prediction", Int64.Type}}, "fr-FR")
+				in
+				    Types
+
